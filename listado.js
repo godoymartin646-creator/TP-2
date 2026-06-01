@@ -29,9 +29,19 @@ function renderizar(lista) {
 renderizar(juegos);
 btnTodos.classList.add("activo");
 
-//Evento: mostrar todos
+//evento: mostrar todos
 btnTodos.addEventListener("click", function() {
   renderizar(juegos);
   btnTodos.classList.add("activo");
   btnAccion.classList.remove("activo");
+});
+
+//evento: filtrar con filter()
+btnAccion.addEventListener("click", function() {
+  const soloAccion = juegos.filter(function(j) {
+    return j.categoria === "accion";
+  });
+  renderizar(soloAccion);
+  btnAccion.classList.add("activo");
+  btnTodos.classList.remove("activo");
 });
