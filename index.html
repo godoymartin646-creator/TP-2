@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú de meriendas</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="active">Inicio</a>
+    <a href="destacados.html">Destacados</a>
+    <a href="listado.html">Listado</a>
+  </nav>
+
+  <div class="pagina">
+    <h1>Menú de meriendas</h1>
+    <p class="subtitulo">Opciones saludables para disfrutar durante el día</p>
+
+    <div class="tarjeta">
+      <h2>Meriendas disponibles</h2>
+      <ul id="lista-meriendas"></ul>
+
+      <div class="acciones">
+        <button id="btn-cantidad">Ver cantidad total</button>
+        <p id="resultado">
+          El menú tiene <span id="cantidad"></span> meriendas disponibles.
+        </p>
+      </div>
+    </div>
+
+    <div class="tarjeta">
+      <h2>Explorar el sitio</h2>
+      <div class="enlaces-navegacion">
+        <a href="destacados.html" class="enlace-pagina">
+          <div class="etiqueta">Página</div>
+          Destacados
+        </a>
+        <a href="listado.html" class="enlace-pagina">
+          <div class="etiqueta">Página</div>
+          Listado completo
+        </a>
+      </div>
+    </div>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
