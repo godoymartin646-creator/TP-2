@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destacados</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="destacados.html" class="active">Destacados</a>
+    <a href="listado.html">Listado</a>
+  </nav>
+
+  <div class="pagina">
+    <h1>Películas destacadas</h1>
+    <p class="subtitulo">Hacé clic en una tarjeta para seleccionarla</p>
+
+    <div class="tarjeta-contenedor">
+      <h2>Seleccioná tus favoritas</h2>
+      <div class="grilla-tarjetas" id="grilla-tarjetas"></div>
+      <p id="contador-seleccion">Seleccionadas: <span id="num-seleccion">0</span></p>
+    </div>
+
+    <p><a href="index.html" class="enlace-pagina"> Volver al inicio</a></p>
+  </div>
+
+  <script src="destacados.js"></script>
+</body>
+</html>
