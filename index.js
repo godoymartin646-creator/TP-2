@@ -7,7 +7,7 @@ const meriendas = [
   { nombre: "Zanahoria con hummus",            emoji: "🥕", desc: "Vitamina A y proteína vegetal" }
 ];
 
-// Renderizar lista con map()
+//Renderizar lista con map()
 const lista = document.getElementById("lista-meriendas");
 
 meriendas.map(function(m) {
@@ -23,7 +23,7 @@ meriendas.map(function(m) {
   lista.appendChild(li);
 });
 
-// Función que muestra la cantidad en el DOM
+//Función que muestra la cantidad en el DOM
 function mostrarCantidad() {
   const total = meriendas.length;
   const resultado = document.getElementById("resultado");
@@ -35,5 +35,5 @@ function mostrarCantidad() {
   }
 }
 
-// Manejo de evento
+/*Manejo de eventos*/
 document.getElementById("btn-cantidad").addEventListener("click", mostrarCantidad);
